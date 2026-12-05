@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<preferences>
+ <debug showDebugMenu="0" />
+ <systemtable>
+  <columns>
+   <connections preferredWidth="127" />
+   <irq preferredWidth="34" />
+  </columns>
+ </systemtable>
+ <clocktable>
+  <columns>
+   <clockname preferredWidth="548" />
+   <clocksource preferredWidth="548" />
+   <frequency preferredWidth="528" />
+  </columns>
+ </clocktable>
+ <library
+   expandedCategories="Library,Library/Interface Protocols/Serial,Project,Library/Bridges/Memory-Mapped,Library/Bridges,Library/Interface Protocols,Library/Verification/Debug &amp; Performance,Library/Verification" />
+ <window width="1920" height="1030" x="-9" y="-9" />
+ <hdlexample language="VERILOG" />
+ <generation simulation="NONE" synthesis="VERILOG" />
+</preferences>
